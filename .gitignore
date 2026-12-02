@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Data and Videos (No raw data allowed)
+data/
+videos/
+*.mp4
+*.avi
+*.mov
+*.npz
+*.pth
+
+# Results
+results/

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite the following paper:"
+authors:
+  - family-names: "Sun"
+    given-names: "Litong"
+  - family-names: "Li"
+    given-names: "Sihang"
+  - family-names: "Jin"
+    given-names: "Shuhan"
+  - family-names: "Zhang"
+    given-names: "Tingwei"
+  - family-names: "Ding"
+    given-names: "Wei"
+  - family-names: "Peng"
+    given-names: "Feng"
+title: "Training-Free, Explainable Detection of Runway Walking Faults from a Single Frontal Video Using Interpretable Kinematic Channels and Dynamic Time Warping"
+year: 2026
