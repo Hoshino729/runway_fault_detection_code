@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 import cv2
 from multiprocessing import Pool
-from gaitlib import BASE
+from gaitlib import BASE, load_pose
 
 ROOT = os.environ.get("RUNWAY_VIDEOS", os.path.join(BASE, "videos"))   # folder with the raw videos
 VARIANT = os.environ.get("RTM_VARIANT", "x")   # x: RTMPose-x 384x288 ; m: RTMPose-m 256x192
@@ -33,7 +33,7 @@ def run(args):
         return vid, "skip", 0
     from rtmlib import RTMPose
     model = RTMPose(ONNX, model_input_size=INPUT, backend="onnxruntime", device="cpu")
-    mp = np.load(os.path.join(BASE, "data", "pose_mp", f"{vid}.npz"))
+    mp = load_pose(vid, "pose_mp")
     mimg = mp["img"]
     cap = cv2.VideoCapture(os.path.join(ROOT, rel))
     fps = cap.get(cv2.CAP_PROP_FPS)
