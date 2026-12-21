@@ -6,6 +6,7 @@ from gaitlib import BASE
 ROOT = os.environ.get("RUNWAY_VIDEOS", os.path.join(BASE, "videos"))   # folder with the raw videos
 OUT = os.path.join(BASE, "data", "manifest.csv")
 
+# Keys below are the Chinese folder names in the raw dataset; values are the English labels used in the paper.
 STYLE_EN = {"一字步": "one-line", "丁字步": "T-step", "休闲步": "casual", "基础步": "basic",
             "礼服步": "gown", "常规步": "regular"}
 ERROR_EN = {"内八": "in-toeing", "外八": "out-toeing", "含胸驼背": "slouching",
